@@ -19,5 +19,8 @@ EOF
 
 sudo apt update
 
-echo "Install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin"
+echo -e "\nInstall docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin\n"
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
+
+echo -e "\nAdd user to docker group\n"
+sudo usermod -aG docker $USER
