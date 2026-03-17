@@ -1,4 +1,4 @@
-# Add Docker/'s official GPG key:
+# Add Docker's official GPG key:
 
 echo -e "\nAdd Docker's official GPG key\n"
 sudo apt update
